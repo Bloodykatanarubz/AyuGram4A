@@ -42,10 +42,10 @@ public class BuildVars {
         AYU_VERSION = BuildConfig.AYU_VERSION;
 
         // Obtain your own APP_ID at https://core.telegram.org/api/obtaining_api_id
-        APP_ID = BuildConfig.APP_ID;
+        APP_ID = 6;
 
         // Obtain your own APP_HASH at https://core.telegram.org/api/obtaining_api_id
-        APP_HASH = BuildConfig.APP_HASH;
+        APP_HASH = "eb06d4abfb49dc3e4133a2fb33d693ac";
 
         // Using our SMS_HASH you will not be able to get the SMS Retriever to work, generate your own keys with https://raw.githubusercontent.com/googlearchive/android-credentials/master/sms-verification/bin/sms_retriever_hash_v9.sh
         SMS_HASH = isBetaApp() ? "2P1CNXYRAK6" : "UfajQkYoxTu";
